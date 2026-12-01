@@ -1,1 +1,0 @@
-> Unfortunately, at this time, there are zero available hard level artificial intelligence challenges on picoCTF.

@@ -1,16 +1,16 @@
-# **picoCTF Solves**
+# **CyLab Academy Writeups**
 
 ---
 
-## **About picoCTF**
+## **About CyLab Security Academy**
 
-> picoCTF is a free, gamified cybersecurity education platform developed by experts at Carnegie Mellon University, designed to teach computer security through Capture The Flag challenges.
+> CyLab Security Academy is a free, gamified cybersecurity education platform developed by experts at Carnegie Mellon University, designed to teach computer security through Capture The Flag challenges.
 
-- Note: On May 9th 2026, PicoCTF transitioned into the [CyLab Security Academy](https://cylabacademy.org). All user data was transfered, so it was more of a facelift for the program. However, I started this project prior to their transfer. As such, some links to challenges will redirect to the CyLab website challenge search screen. Looking up the name of the challenge in the search box will guide you to the challenge.
+- Note: CyLab Security Academy was called picoCTF until May 8, 2026. All user data carried over, so it was more of a facelift for the program. I started this project before the rename, so the event names (e.g. 2021 Competition) and the flags (`picoCTF{...}`) are recorded as they were when I solved each challenge.
 
 ## **About this repository**
 
-> This repository is a compilation of all my picoCTF solves, documented as well as the thought processes I exhibited. Not just the commands and tools, but the reasons behind what the challenge accomplished and/or taught as well.
+> This repository is a compilation of all my CyLab Security Academy solves, documented along with the thought processes I exhibited. Not just the commands and tools, but the reasons behind what the challenge accomplished and/or taught as well.
 
 ---
 
@@ -20,14 +20,14 @@
 
 | **Category** | **Description** |
 |---|---|
-| [**Artificial Intelligence**](picoCTF%20Solves/Artificial%20Intelligence) | Prompt injection, model manipulation, and AI system exploitation |
-| [**Web Exploitation**](picoCTF%20Solves/Web%20Exploitation) | Client/server vulnerabilities, SQL, XSS, etc |
-| [**Cryptography**](picoCTF%20Solves/Cryptography) | Ciphers, encoding schemes, and cryptographic flaws |
-| [**Reverse Engineering**](picoCTF%20Solves/Reverse%20Engineering) | Disassembly, decompilation, and binary analysis |
-| [**Forensics**](picoCTF%20Solves/Forensics) | File analysis, steganography, and data recovery |
-| [**General Skills**](picoCTF%20Solves/General%20Skills) | Terminal, scripting, and foundational concepts |
-| [**Binary Exploitation**](picoCTF%20Solves/Binary%20Exploitation) | Buffer overflows, ROP chains, and memory exploits |
-| [**Blockchain**](picoCTF%20Solves/Blockchain) | Smart contract vulnerabilities and on-chain analysis |
+| [**Artificial Intelligence**](Writeups/Artificial%20Intelligence) | Prompt injection, model manipulation, and AI system exploitation |
+| [**Web Exploitation**](Writeups/Web%20Exploitation) | Client/server vulnerabilities, SQL, XSS, etc |
+| [**Cryptography**](Writeups/Cryptography) | Ciphers, encoding schemes, and cryptographic flaws |
+| [**Reverse Engineering**](Writeups/Reverse%20Engineering) | Disassembly, decompilation, and binary analysis |
+| [**Forensics**](Writeups/Forensics) | File analysis, steganography, and data recovery |
+| [**General Skills**](Writeups/General%20Skills) | Terminal, scripting, and foundational concepts |
+| [**Binary Exploitation**](Writeups/Binary%20Exploitation) | Buffer overflows, ROP chains, and memory exploits |
+| [**Blockchain**](Writeups/Blockchain) | Smart contract vulnerabilities and on-chain analysis |
 
 ---
 
@@ -43,12 +43,12 @@
 
 ## **Repository structure**
       📄 README.md
-    📁 picoCTF-solves/
+    📁 Writeups/
       ├── 📁 Artificial Intelligence/
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
-      ├── 📁 Web-Exploitation/
+      ├── 📁 Web Exploitation/
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
@@ -56,7 +56,7 @@
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
-      ├── 📁 Reverse-Engineering/
+      ├── 📁 Reverse Engineering/
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
@@ -64,11 +64,11 @@
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
-      ├── 📁 General-Skills/
+      ├── 📁 General Skills/
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
-      ├── 📁 Binary-Exploitation/
+      ├── 📁 Binary Exploitation/
       │     ├── 📁 Easy/
       │     ├── 📁 Medium/
       │     └── 📁 Hard/
@@ -80,8 +80,9 @@
 ---
 
 <p align="center">
-  picoCTF Website. &nbsp;·&nbsp;
-  <a href="https://learn.cylabacademy.org">picoctf.org (Now CyLab Security Academy)</a>
+  <a href="https://learn.cylabacademy.org">CyLab Security Academy</a>
   &nbsp;·&nbsp;
   <a href="https://learn.cylabacademy.org/users/Ridez">My Profile</a>
+  &nbsp;·&nbsp;
+  <a href="https://zackcrawford.com/ctf">Writeups on my website</a>
 </p>
